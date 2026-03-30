@@ -1,19 +1,6 @@
 ---
 title: Welcome to mary-burak-v1.0
-excerpt: >-
-  Welcome to Mary Burak's Application for Enterprise Support Engineer I'm a
-  Senior Technical Support Engineer with a background in enterprise SaaS, API
-  debugging, authentication troubleshooting, and the particular art of
-  translating between what customers say and what engineers need to hear. I've
-  spent my career at the intersection of complex technical systems and the
-  humans trying to use them. At Axonius, I managed roughly 50 active cases at a
-  time, built AI workflows that outperformed more complicated approaches, and
-  cleared a full enterprise customer ticket backlog -- something that hadn't
-  been done before. I care a lot about documentation. Not as an afterthought,
-  but as infrastructure. Clear docs reduce ticket volume, build customer
-  confidence, and let support engineers spend their time on genuinely hard
-  problems instead of re-explaining the same thing. That's why ReadMe's mission
-  resonates with me. This project is my application. Take a look around.
+excerpt: Welcome to Mary Burak's Application for Enterprise Support Engineer.
 hidden: false
 ---
 <Callout icon="📘" theme="info">
@@ -22,6 +9,7 @@ hidden: false
 
 <Cards>
   {/* Edit the props below to customize these components */}
+
   <Card title="Quick Start" href="#" icon="fa-duotone fa-rocket-launch">Learn how to get started with our product</Card>
 
   <Card title="API Reference" href="#" icon="fa-duotone fa-code-simple">Explore endpoints and build your integration</Card>
@@ -59,4 +47,7 @@ hidden: false
   <Card kind="tile" title="Sync" href="#" icon="fa-duotone fa-code-compare">Connect to a storage provider</Card>
 </Cards>
 
-<br />
+  
+
+  
+I'm a Senior Technical Support Engineer with a background in enterprise SaaS, API debugging, authentication troubleshooting, and the particular art of translating between what customers say and what engineers need to hear.
