@@ -6,8 +6,6 @@ hidden: false
 metadata:
   robots: index
 ---
-<br />
-
 What Do Fish Say When They Hit a Concrete Wall?
 Dam!
 
