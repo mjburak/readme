@@ -6,13 +6,14 @@ metadata:
   robots: index
 ---
 During my interview process with Tines, the recruiter mentioned I'd be going through their bootcamp as part of the evaluation. Rather than wait for it to be assigned, I found it on my own and ran through it immediately.
-The original documentation made it genuinely hard to distinguish informational content from actionable steps. Gotchas were buried, context was missing, and the formatting didn't reflect how a builder actually thinks through a workflow. That kind of documentation doesn't just frustrate users, it generates support tickets that didn't need to exist.
+The original documentation made it genuinely hard to distinguish informational content from actionable steps. Gotchas were buried, context was missing, and the formatting didn't reflect how a builder actually thinks through a workflow. That kind of documentation doesn't just frustrate users. It generates support tickets that didn't need to exist.  
 
-So I rewrote it.
+So I rewrote it.  
 
-The revised version restructured the content around task clarity, surfaced the gotchas where they were actually relevant, and added a Fundamental Concepts section that gives builders the mental model they need before they start clicking. I submitted it to Tines, and their documentation manager was impressed.  
+The revised version restructured the content around task clarity, surfaced the gotchas where they were actually relevant, and added a Fundamental Concepts section that gives builders the mental model they need before they start clicking. I submitted it to Tines, and their documentation manager was impressed.
+The official bootcamp uses an AI Agent action to summarize alerts, which requires AI features to be enabled in your tenant and is not available on the free tier. I found that replacing it with an Event Transform action in Automatic mode achieves the same result without that requirement, since Automatic mode generates Python code at build time rather than invoking an LLM at runtime.  
 
-Tines has since updated their bootcamp. You can see the current version at tines.com/bootcamp-fundamentals. My version is below.
+Tines has since updated their bootcamp. You can see the current version at tines.com/bootcamp-fundamentals. My version is linked below.
 
 ***
 
