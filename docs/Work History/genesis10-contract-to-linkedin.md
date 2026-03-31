@@ -6,8 +6,6 @@ hidden: false
 metadata:
   robots: index
 ---
-<br />
-
 LinkedIn is the world's largest professional networking platform, with a massive underlying engineering infrastructure to match. Genesis10 placed me there as a contractor supporting LinkedIn's internal developer tooling and CI/CD ecosystem.
 
 My initial role was triaging mis-routed Jira tickets to the correct engineering teams. It sounds simple but requires understanding enough about each team's domain to know where things actually belong. Later I was brought in to help the automation team improve the routing logic upstream, reducing mis-triage at the source.
